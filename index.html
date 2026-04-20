@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emily Krasinski</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+ body {
+    margin: 0;
+    background: #e6e6e6;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* WRAPS ALL LETTERS */
+.hero-text {
+    margin-top: 40px;
+    display: inline-flex;
+    gap: 5px;
+}
+
+/* EACH INDIVIDUAL LETTER */
+.letter {
+    font-family: 'Anton', sans-serif; /* ← THIS is the key change */
+    font-size: 180px;
+    font-weight: 600;
+    letter-spacing: 5px;
+
+    width: 150px;
+    height: 300px;
+    display: inline-block;
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* Position script ON TOP of EMILY */
+.overlay-script {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* perfect center */
+
+    font-family: 'Great Vibes', cursive;
+    font-size: 90px;
+    pointer-events: none;
+}
+
+/* IMAGES FOR EACH LETTER */
+.e { background-image: url('e.jpg'); }
+.m { background-image: url('m.jpg'); }
+.i { background-image: url('i.jpg'); }
+.l { background-image: url('l.jpg'); }
+.y { background-image: url('y.jpg'); }
+
+/* Script overlay (Krasinski) */
+.overlay-script {
+    font-family: 'Great Vibes', cursive;
+    font-size: 80px;
+    margin-top: -30px;
+}
+
+/* NAVBAR */
+.nav {
+    margin-top: 20px;
+    border-top: 1px solid black;
+    padding-top: 10px;
+}
+
+.nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    justify-content: center;
+    margin: 10%;
+    gap: 40px;
+}
+
+.content img {
+    width: 300px;
+}
+
+.text-block {
+    width: 300px;
+    text-align: left;
+}
+
+/* SOCIAL ICONS */
+.footer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center; /* centers horizontally */
+    align-items: center;
+    gap: 15px; /* space between icons */
+}
+
+.footer img {
+    width: 30px;   /* makes icons smaller */
+    height: auto;
+    transition: transform 0.2s ease;
+}
+.resume-btn {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px 14px;
+    border: 1px solid black;
+    color: black;
+    background: white;
+    transition: 0.2s;
+}
+
+.resume-btn:hover {
+    background: black;
+    color: white;
+}
+/* optional hover effect */
+.footer img:hover {
+    transform: scale(1.2);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero-wrapper">
+    <div class="hero-text">
+        <span class="letter e">E</span>
+        <span class="letter m">M</span>
+        <span class="letter i">I</span>
+        <span class="letter l">L</span>
+        <span class="letter y">Y</span>
+    </div>
+    <div class="overlay-script">
+        Krasinski
+    </div>
+</div>
+
+<!-- NAV -->
+<div class="nav">
+    <a href="#">About</a>
+    <a href="#">Media</a>
+    <a href="#">Events</a>
+    <a href="#">Contact</a>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+    <img src="main.jpg" alt="Emily">
+    <div class="text-block">
+        <p>
+           Place holder for About Section
+        </p>
+    </div>
+</div>
+
+<!--FOOTER -->
+<div class="footer">
+    <a href="https://x.com" target="_blank">
+        <img src="x.png" alt="X">
+    </a>
+    <a href="https://instagram.com" target="_blank">
+        <img src="insta.png" alt="Instagram">
+    </a>
+    <a href="https://linkedin.com" target="_blank">
+        <img src="linked.png" alt="linkedin">
+    </a>
+    <a href="resume.pdf" download class="resume-btn">
+        Download Resume
+    </a>
+</div>
+
+</body>
+</html>
